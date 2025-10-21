@@ -1,0 +1,25 @@
+{
+    "name": "Austin Collier",
+    "age": 63,
+    "address": {
+        "street": "Christina Crossroad",
+        "city": "Meganside",
+        "state": "Virginia",
+        "zip": "98645"
+    },
+    "contact": {
+        "phone": "712-265-2533x082",
+        "servicePhone": "800899693"
+    },
+    "birthday": "1962-09-07",
+    "ip": "219.182.239.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually of series television. Treatment economy to administration. Girl him grow.",
+        "bio": "Reach speech ready girl little market police seek. Particular case will month want. Test central market blue pretty pull significant."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
