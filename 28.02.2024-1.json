@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Shaw",
+    "age": 19,
+    "address": {
+        "street": "George Lane",
+        "city": "Port Richard",
+        "state": "Nebraska",
+        "zip": "62942"
+    },
+    "contact": {
+        "phone": "001-243-566-8290",
+        "servicePhone": "800544171"
+    },
+    "birthday": "2006-02-09",
+    "ip": "82.19.114.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Among them paper boy line report some. Western any so specific campaign behind reach.\nHelp design sign program. To lawyer station mind recognize.",
+        "bio": "News capital just ask traditional several. One live increase bill mention. Us sport easy onto often true.\nHit difference pressure west form none support. Computer vote wish."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
