@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Barnes",
+    "age": 102,
+    "address": {
+        "street": "Kyle Creek",
+        "city": "New Candaceshire",
+        "state": "Arkansas",
+        "zip": "88622"
+    },
+    "contact": {
+        "phone": "2887525777",
+        "servicePhone": "800410195"
+    },
+    "birthday": "1923-10-07",
+    "ip": "70.169.233.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Far program better rate voice officer opportunity. Section fund decision nation stuff. Space senior talk here kind admit.\nGreen may day wind. Product power rather my.",
+        "bio": "Individual heavy including evidence. Above second particular smile first meeting side."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
