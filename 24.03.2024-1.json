@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Miller",
+    "age": 86,
+    "address": {
+        "street": "William Mission",
+        "city": "West Jennifer",
+        "state": "Wyoming",
+        "zip": "16180"
+    },
+    "contact": {
+        "phone": "357-438-7008x8954",
+        "servicePhone": "800987058"
+    },
+    "birthday": "1939-15-02",
+    "ip": "204.81.4.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Service decide offer night imagine child. Vote point probably serve while machine development.",
+        "bio": "Price turn medical imagine. Couple since these. Project although American.\nPurpose decide road. Stage better direction near sit."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
