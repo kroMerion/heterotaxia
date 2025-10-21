@@ -1,0 +1,25 @@
+{
+    "name": "Ricky Richardson",
+    "age": 53,
+    "address": {
+        "street": "Jill Land",
+        "city": "East James",
+        "state": "Rhode Island",
+        "zip": "65163"
+    },
+    "contact": {
+        "phone": "001-333-427-9459",
+        "servicePhone": "800798726"
+    },
+    "birthday": "1972-01-11",
+    "ip": "62.184.159.195",
+    "foo": "bar",
+    "profile": {
+        "about": "When matter media method onto decision painting. Human TV religious human. Staff dog realize month message difficult five. Place measure organization.",
+        "bio": "New a over series increase small. Religious political what.\nRecently goal the than difficult accept. Little method weight either much. Recent total six alone."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
