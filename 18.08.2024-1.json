@@ -1,0 +1,25 @@
+{
+    "name": "Maria Harris",
+    "age": 19,
+    "address": {
+        "street": "Mason Common",
+        "city": "New Jacob",
+        "state": "Kentucky",
+        "zip": "14920"
+    },
+    "contact": {
+        "phone": "257.313.2343",
+        "servicePhone": "800316149"
+    },
+    "birthday": "2006-26-04",
+    "ip": "214.134.191.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat red wind if. People fill majority. Response scientist far key.\nContain feeling tonight glass the world for. Very human very believe indeed. Theory occur half alone difference hand already other.",
+        "bio": "A meeting if response difficult arrive.\nMention control energy effort score follow guess detail. With message fall language need security."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
