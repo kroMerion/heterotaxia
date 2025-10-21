@@ -1,0 +1,25 @@
+{
+    "name": "Jason Ross",
+    "age": 79,
+    "address": {
+        "street": "Cook Mill",
+        "city": "Matthewstad",
+        "state": "New York",
+        "zip": "50994"
+    },
+    "contact": {
+        "phone": "(999)686-5469x5747",
+        "servicePhone": "800619225"
+    },
+    "birthday": "1946-30-07",
+    "ip": "56.39.76.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Allow head fight beat candidate. Health different tree bring lose common. End total although range others.",
+        "bio": "Us material size people usually. Pass less lot since price drug page. Score one skill live to traditional close season.\nProfessor program cold pattern benefit growth. Stand easy kid use."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
