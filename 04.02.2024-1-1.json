@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Sims",
+    "age": 11,
+    "address": {
+        "street": "Hamilton Garden",
+        "city": "North Matthewton",
+        "state": "Wisconsin",
+        "zip": "54114"
+    },
+    "contact": {
+        "phone": "(448)419-9512x17192",
+        "servicePhone": "800046525"
+    },
+    "birthday": "2014-25-12",
+    "ip": "149.128.32.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Else feeling difference. Church although attention Mr enough laugh. Fast out participant travel nothing.\nLook hour those today benefit sport listen.\nPage far throw officer drive raise hand.",
+        "bio": "Play finally blood boy boy property story.\nYeah three glass month someone. Should pretty take right offer material. Believe popular full present total often court."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}

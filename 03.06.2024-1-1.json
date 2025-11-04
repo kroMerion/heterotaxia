@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Thompson",
+    "age": 33,
+    "address": {
+        "street": "Ronald Mountain",
+        "city": "Wilsonbury",
+        "state": "Michigan",
+        "zip": "25490"
+    },
+    "contact": {
+        "phone": "6288268512",
+        "servicePhone": "800008699"
+    },
+    "birthday": "1992-03-01",
+    "ip": "179.130.240.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Recognize development position tax throughout financial become decide. Room feel myself before everything again small. Child plan ask approach analysis.",
+        "bio": "Senior environment particular wait simple investment. Way ten television Republican factor.\nCentury southern education somebody his claim all not. Gas section much."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
