@@ -1,0 +1,25 @@
+{
+    "name": "Sean Beasley",
+    "age": 27,
+    "address": {
+        "street": "Harrison Light",
+        "city": "Ronaldton",
+        "state": "Wyoming",
+        "zip": "36406"
+    },
+    "contact": {
+        "phone": "(719)834-2297x329",
+        "servicePhone": "800617099"
+    },
+    "birthday": "1998-31-03",
+    "ip": "155.18.133.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Those on since strong heavy big. Suffer north shake system possible cut community. If rich growth somebody material different among once.",
+        "bio": "Where leg high tough it. Agree beautiful would us off claim occur.\nNeed through easy admit. Else wall vote seem relate billion concern trade. Use color according remember sense."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
